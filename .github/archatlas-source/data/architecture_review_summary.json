@@ -1,32 +1,32 @@
 {
-  "models": 1383,
+  "models": 1384,
   "config_status": {
-    "ok": 1297,
+    "ok": 1298,
     "not-found": 23,
     "http-401": 63
   },
-  "analyzed": 1297,
-  "with_structural_findings": 1291,
+  "analyzed": 1298,
+  "with_structural_findings": 1292,
   "without_config": 86,
   "module_findings": {
     "decoder-only": 1248,
-    "rope": 1149,
-    "rmsnorm": 1084,
-    "gqa": 808,
-    "moe-ffn": 499,
-    "hybrid-attention": 317,
+    "rope": 1150,
+    "rmsnorm": 1085,
+    "gqa": 809,
+    "moe-ffn": 500,
+    "hybrid-attention": 318,
     "sliding-window": 171,
     "mtp": 96,
     "mamba2": 69,
     "mla": 65,
     "gated-conv": 46,
-    "gated-deltanet": 19,
+    "gated-deltanet": 20,
     "deepseek-sparse-attention": 9,
     "gated-attention": 4,
     "kda": 2
   },
   "finding_confidence": {
-    "direct-config": 5249,
-    "family-config-inference": 337
+    "direct-config": 5253,
+    "family-config-inference": 339
   }
 }
