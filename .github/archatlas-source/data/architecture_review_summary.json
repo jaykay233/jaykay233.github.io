@@ -1,13 +1,13 @@
 {
-  "models": 1384,
+  "models": 1385,
   "config_status": {
     "ok": 1298,
-    "not-found": 23,
+    "not-found": 24,
     "http-401": 63
   },
   "analyzed": 1298,
   "with_structural_findings": 1292,
-  "without_config": 86,
+  "without_config": 87,
   "module_findings": {
     "decoder-only": 1248,
     "rope": 1150,
