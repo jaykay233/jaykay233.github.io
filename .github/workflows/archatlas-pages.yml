@@ -44,6 +44,9 @@ jobs:
           # Preserve the independent interview index when the root snapshot is replaced.
           mkdir -p public/interview-questions
           rsync -a interview-questions/ public/interview-questions/
+          # Preserve PDF inference reports when the root snapshot is replaced.
+          mkdir -p public/inference-reports
+          rsync -a inference-reports/ public/inference-reports/
       - name: Replace the website root with ArchAtlas
         run: |
           rsync -a --delete --exclude='/.git/' --exclude='/.github/' --exclude='/public/' --exclude='/scripts/' --exclude='/tests/' --exclude='/.gitignore' public/ ./

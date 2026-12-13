@@ -1,0 +1,32 @@
+{
+  "updated_at": "2026-12-13",
+  "reports": [
+    {
+      "id": "k3-llm-optimization",
+      "title": "SpacemiT K3 端侧 LLM 推理性能分析与工具链优化",
+      "model": "MiniCPM5-2B",
+      "date": "2026-11-15",
+      "summary": "在 SpacemiT K3 上把 MiniCPM5-2B 从 0.59 tok/s 提升到 17.7 tok/s。记录 IME2 后端、线程数、CPU 频率，以及 UFS 写入受限时的存储情况。",
+      "tags": ["K3", "llama.cpp", "端侧"],
+      "file": "k3-llm-optimization.pdf"
+    },
+    {
+      "id": "k3-10k-throughput",
+      "title": "SpacemiT K3 · 10K 上下文推理吞吐优化",
+      "model": "MiniCPM5 / Q4_0",
+      "date": "2026-11-20",
+      "summary": "相对 mtmd-backend 基线，10K prefill 从 40.00 t/s 到 58.90 t/s，decode 从 5.86 t/s 到 13.22 t/s。记录 TCM、优化后端和 DSpark 投机解码。",
+      "tags": ["K3", "10K", "吞吐"],
+      "file": "k3-10k-throughput.pdf"
+    },
+    {
+      "id": "minicpm5-2b-heterogeneous-inference",
+      "title": "MiniCPM5-2B 在国产加速卡上的推理优化",
+      "model": "MiniCPM5-2B",
+      "date": "2026-10-22",
+      "summary": "BI-V150 与 MetaX C500 上的 MiniCPM5-2B 推理优化记录。4k 与 16k 完整负载分别对照各自的竞赛基线。",
+      "tags": ["BI-V150", "MetaX C500", "vLLM"],
+      "file": "minicpm5-2b-heterogeneous-inference.pdf"
+    }
+  ]
+}

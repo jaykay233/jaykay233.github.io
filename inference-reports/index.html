@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f6f2">
+  <title>模型推理优化记录 · ArchAtlas</title>
+  <link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="返回 ArchAtlas"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><span><b>archatlas</b><small>INFERENCE OPTIMIZATION NOTES</small></span></a>
+      <nav>
+        <a href="/">模型架构图谱</a>
+        <span class="divider">/</span>
+        <a href="/interview-questions/">面试题库</a>
+        <span class="divider">/</span>
+        <span>推理优化记录</span>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="pulse"></span> PDF REPORT ARCHIVE <span class="updated" id="updated">持续更新</span></div>
+        <h1>模型推理 <em>优化记录</em></h1>
+        <p>这里存放模型推理优化的记录报告。每份记录以 PDF 保存，可按模型、日期和关键词查找，并在页面内打开或下载。</p>
+        <div class="hero-meta"><span>PDF 原文</span><span>按模型和日期归档</span><span id="report-total">0 份报告</span></div>
+      </section>
+      <section class="toolbar">
+        <div><span class="section-kicker">REPORT INDEX</span><h2 id="list-title">全部报告 <small id="result-count">0</small></h2></div>
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索标题、模型或关键词…" autocomplete="off"></label>
+      </section>
+      <section class="report-layout">
+        <div class="report-list" id="reports" aria-live="polite"></div>
+        <aside class="viewer" id="viewer" hidden>
+          <div class="viewer-head">
+            <div>
+              <span class="section-kicker">PDF</span>
+              <h2 id="viewer-title">报告预览</h2>
+            </div>
+            <div class="viewer-actions">
+              <a id="viewer-open" href="#" target="_blank" rel="noopener">新窗口打开</a>
+              <a id="viewer-download" href="#" download>下载 PDF</a>
+              <button type="button" id="viewer-close">关闭预览</button>
+            </div>
+          </div>
+          <iframe id="viewer-frame" title="PDF 报告预览"></iframe>
+        </aside>
+      </section>
+      <footer><span>ARCHATLAS · INFERENCE REPORTS</span><span>报告文件保存在 inference-reports/files/，目录写在 reports.json。</span></footer>
+    </main>
+  </div>
+  <script src="./app.js?v=1" defer></script>
+</body>
+</html>
