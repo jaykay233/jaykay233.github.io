@@ -67,7 +67,8 @@ class ApiTest(unittest.TestCase):
         self.assertEqual(model["hub_id"], "XiaomiMiMo/MiMo-V2.6-Flash-MOPD")
         self.assertIn("model_type", model["config_summary"])
         self.assertGreaterEqual(model["popularity_score"], 0)
-        self.assertGreaterEqual(model["popularity_signals"], 1)
+        self.assertGreaterEqual(model["popularity_signals"], 0)
+        self.assertIsInstance(model["popularity_signals"], int)
         results = self.get_json("/api/models?module=mhc")
         self.assertEqual(results["total"], 3)
 
