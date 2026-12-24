@@ -100,7 +100,7 @@
     "downloads_snapshot": 397,
     "likes_snapshot": 6,
     "rankings": {
-      "trendingScore": 205
+      "trendingScore": 206
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · deepseek_v4",
@@ -218,7 +218,7 @@
     "rankings": {
       "trendingScore": 1,
       "likes": 148,
-      "lastModified": 532
+      "lastModified": 536
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · nemotron_h",
@@ -1146,10 +1146,10 @@
     "hub_created": "2026-12-01",
     "hub_updated": "2026-12-23",
     "downloads_snapshot": 328,
-    "likes_snapshot": 577,
+    "likes_snapshot": 579,
     "rankings": {
       "trendingScore": 2,
-      "likes": 286
+      "likes": 284
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · glm_loop_text",
@@ -1242,9 +1242,9 @@
     "hub_created": "2026-12-01",
     "hub_updated": "2026-12-23",
     "downloads_snapshot": 126,
-    "likes_snapshot": 48,
+    "likes_snapshot": 49,
     "rankings": {
-      "trendingScore": 26
+      "trendingScore": 25
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · glm_loop_text",
@@ -1940,7 +1940,7 @@
     "downloads_snapshot": 5894,
     "likes_snapshot": 234,
     "rankings": {
-      "trendingScore": 235,
+      "trendingScore": 236,
       "likes": 735
     },
     "added_in_snapshot": true,
@@ -12643,7 +12643,7 @@
     "likes_snapshot": 577,
     "rankings": {
       "trendingScore": 295,
-      "likes": 285
+      "likes": 286
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · bailing_hybrid",
@@ -30157,7 +30157,7 @@
     "likes_snapshot": 452,
     "rankings": {
       "downloads": 923,
-      "likes": 365
+      "likes": 366
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · lfm2",
@@ -81688,7 +81688,7 @@
     "downloads_snapshot": 1547696,
     "likes_snapshot": 5537,
     "rankings": {
-      "trendingScore": 56,
+      "trendingScore": 55,
       "downloads": 36,
       "likes": 6
     },
@@ -82413,7 +82413,7 @@
     "downloads_snapshot": 38830,
     "likes_snapshot": 384,
     "rankings": {
-      "likes": 428
+      "likes": 429
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3_moe",
@@ -85951,7 +85951,7 @@
     "downloads_snapshot": 175221,
     "likes_snapshot": 1106,
     "rankings": {
-      "trendingScore": 108,
+      "trendingScore": 107,
       "downloads": 336,
       "likes": 116
     },
@@ -105604,7 +105604,7 @@
     "downloads_snapshot": 11286470,
     "likes_snapshot": 589,
     "rankings": {
-      "trendingScore": 224,
+      "trendingScore": 225,
       "downloads": 3,
       "likes": 276
     },
@@ -105694,7 +105694,7 @@
     "downloads_snapshot": 10088572,
     "likes_snapshot": 1889,
     "rankings": {
-      "trendingScore": 107,
+      "trendingScore": 106,
       "downloads": 4,
       "likes": 49
     },
@@ -106068,7 +106068,7 @@
     "downloads_snapshot": 1757442,
     "likes_snapshot": 643,
     "rankings": {
-      "trendingScore": 223,
+      "trendingScore": 224,
       "downloads": 31,
       "likes": 253
     },
@@ -106156,9 +106156,9 @@
     "hub_created": "2025-04-27",
     "hub_updated": "2025-07-26",
     "downloads_snapshot": 943506,
-    "likes_snapshot": 983,
+    "likes_snapshot": 984,
     "rankings": {
-      "trendingScore": 366,
+      "trendingScore": 283,
       "downloads": 73,
       "likes": 137
     },
@@ -108070,7 +108070,7 @@
     "downloads_snapshot": 9377,
     "likes_snapshot": 1531,
     "rankings": {
-      "trendingScore": 221,
+      "trendingScore": 222,
       "likes": 72
     },
     "added_in_snapshot": true,
@@ -110728,7 +110728,7 @@
     "downloads_snapshot": 75544,
     "likes_snapshot": 3150,
     "rankings": {
-      "trendingScore": 365,
+      "trendingScore": 366,
       "downloads": 613,
       "likes": 23
     },
@@ -115309,7 +115309,7 @@
     "downloads_snapshot": 318203,
     "likes_snapshot": 896,
     "rankings": {
-      "trendingScore": 282,
+      "trendingScore": 281,
       "downloads": 241,
       "likes": 152
     },
@@ -119114,7 +119114,7 @@
     "downloads_snapshot": 35494,
     "likes_snapshot": 384,
     "rankings": {
-      "likes": 427
+      "likes": 428
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen2",
@@ -119476,7 +119476,7 @@
     "downloads_snapshot": 2379148,
     "likes_snapshot": 13741,
     "rankings": {
-      "trendingScore": 106,
+      "trendingScore": 105,
       "downloads": 24,
       "likes": 1
     },
@@ -119591,7 +119591,7 @@
     "downloads_snapshot": 791959,
     "likes_snapshot": 1659,
     "rankings": {
-      "trendingScore": 281,
+      "trendingScore": 280,
       "downloads": 97,
       "likes": 65
     },
@@ -119688,7 +119688,7 @@
     "downloads_snapshot": 533715,
     "likes_snapshot": 1643,
     "rankings": {
-      "trendingScore": 364,
+      "trendingScore": 365,
       "downloads": 141,
       "likes": 67
     },
@@ -119894,7 +119894,7 @@
     "likes_snapshot": 893,
     "rankings": {
       "downloads": 726,
-      "likes": 153
+      "likes": 154
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · llama",
@@ -119982,7 +119982,7 @@
     "downloads_snapshot": 47699,
     "likes_snapshot": 728,
     "rankings": {
-      "trendingScore": 220,
+      "trendingScore": 221,
       "downloads": 909,
       "likes": 209
     },
@@ -120167,7 +120167,7 @@
     "downloads_snapshot": 5467,
     "likes_snapshot": 971,
     "rankings": {
-      "trendingScore": 363,
+      "trendingScore": 364,
       "likes": 142
     },
     "added_in_snapshot": true,
