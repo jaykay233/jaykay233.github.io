@@ -1,5 +1,1501 @@
 [
   {
+    "id": "hf-internlm-sage-ncp-preview-9b-instruct",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Instruct",
+    "name": "Sage-NCP-Preview-9B-Instruct",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Instruct",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-23",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 0,
+    "likes_snapshot": 0,
+    "rankings": {
+      "createdAt": 229,
+      "lastModified": 6
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 262144,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rope",
+          "statement": "配置字段或已识别模型类型表明使用 RoPE/旋转位置编码。",
+          "basis": "rope_theta/rope_scaling/partial_rotary_factor declared in config",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rope",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-blender",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Blender",
+    "name": "Sage-NCP-Preview-9B-Blender",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Blender",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-23",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 0,
+    "likes_snapshot": 0,
+    "rankings": {
+      "createdAt": 230,
+      "lastModified": 2
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 262144,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Blender/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rope",
+          "statement": "配置字段或已识别模型类型表明使用 RoPE/旋转位置编码。",
+          "basis": "rope_theta/rope_scaling/partial_rotary_factor declared in config",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rope",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-agent",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Agent",
+    "name": "Sage-NCP-Preview-9B-Agent",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Agent",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-23",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 0,
+    "likes_snapshot": 0,
+    "rankings": {
+      "createdAt": 231,
+      "lastModified": 4
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 262144,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Agent/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rope",
+          "statement": "配置字段或已识别模型类型表明使用 RoPE/旋转位置编码。",
+          "basis": "rope_theta/rope_scaling/partial_rotary_factor declared in config",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rope",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step536000",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step536000",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step536000",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step536000",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 221
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step536000"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step536000/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step536000/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step536000/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step477000",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step477000",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step477000",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step477000",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 222
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step477000"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step477000/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step477000/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step477000/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step417000",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step417000",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step417000",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step417000",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 223
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step417000"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step417000/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step417000/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step417000/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step358000",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step358000",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step358000",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step358000",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 224
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step358000"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step358000/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step358000/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step358000/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step298000",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step298000",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step298000",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step298000",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 225
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step298000"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step298000/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step298000/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step298000/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step238000",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step238000",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step238000",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step238000",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 226
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step238000"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step238000/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step238000/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step238000/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step179000",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step179000",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step179000",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step179000",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 227
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step179000"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step179000/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step179000/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step179000/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step119000",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step119000",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step119000",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step119000",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 228
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step119000"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step119000/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step119000/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step119000/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step060000",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step060000",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step060000",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step060000",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 229
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step060000"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step060000/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step060000/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step060000/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrainmerge",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-PretrainMerge",
+    "name": "Sage-NCP-Preview-9B-PretrainMerge",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-PretrainMerge",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 230
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-PretrainMerge"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-PretrainMerge/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-PretrainMerge/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-PretrainMerge/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-base-long",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Base-Long",
+    "name": "Sage-NCP-Preview-9B-Base-Long",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Base-Long",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 233
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 262144,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base-Long"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base-Long/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base-Long/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base-Long/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rope",
+          "statement": "配置字段或已识别模型类型表明使用 RoPE/旋转位置编码。",
+          "basis": "rope_theta/rope_scaling/partial_rotary_factor declared in config",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rope",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-midtrain",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Midtrain",
+    "name": "Sage-NCP-Preview-9B-Midtrain",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Midtrain",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 231
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Midtrain"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Midtrain/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Midtrain/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Midtrain/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-base-agentic",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Base-Agentic",
+    "name": "Sage-NCP-Preview-9B-Base-Agentic",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Base-Agentic",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 232
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 262144,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base-Agentic"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base-Agentic/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base-Agentic/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base-Agentic/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rope",
+          "statement": "配置字段或已识别模型类型表明使用 RoPE/旋转位置编码。",
+          "basis": "rope_theta/rope_scaling/partial_rotary_factor declared in config",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rope",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-pretrain-step596047",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Pretrain-step596047",
+    "name": "Sage-NCP-Preview-9B-Pretrain-step596047",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Pretrain-step596047",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 0,
+    "rankings": {
+      "lastModified": 220
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step596047"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step596047/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step596047/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Pretrain-step596047/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
+    "id": "hf-internlm-sage-ncp-preview-9b-base",
+    "hub_id": "internlm/Sage-NCP-Preview-9B-Base",
+    "name": "Sage-NCP-Preview-9B-Base",
+    "organization": "internlm",
+    "family": "Sage-NCP-Preview-9B-Base",
+    "parameters": "9B",
+    "release": "2026-12",
+    "hub_created": "2026-12-22",
+    "hub_updated": "2026-12-24",
+    "downloads_snapshot": 2,
+    "likes_snapshot": 1,
+    "rankings": {
+      "lastModified": 8
+    },
+    "added_in_snapshot": true,
+    "architecture_type": "配置证据待人工复核 · sage_ncp",
+    "architecture_status": "pending",
+    "license": "apache-2.0",
+    "summary": "已读取 Hugging Face config.json，并标注配置可支持的架构线索；自定义模块内部细节仍需依据模型卡、论文与实现代码人工核验。",
+    "modules": [],
+    "architecture": null,
+    "config_summary": {
+      "model_type": "sage_ncp",
+      "architectures": [
+        "SageNCPForCausalLM"
+      ],
+      "num_hidden_layers": 32,
+      "context_length": 8192,
+      "num_experts": null,
+      "top_k_experts": null,
+      "num_attention_heads": 24,
+      "num_key_value_heads": 24,
+      "hidden_act": null,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": null,
+      "sliding_window": null
+    },
+    "sources": [
+      {
+        "label": "Hugging Face 官方模型仓库",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base"
+      },
+      {
+        "label": "配置文件",
+        "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base/blob/main/config.json"
+      }
+    ],
+    "evidence": "结构线索来自 https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base/resolve/main/config.json 的 config.json；此证据仅覆盖配置显式字段/模型类，不据此推断未声明的模块顺序或实现细节。",
+    "confidence": "config-evidence-pending-manual-review",
+    "config_review": {
+      "status": "reviewed",
+      "source": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base/resolve/main/config.json",
+      "evidence_scope": "config.json only; does not establish undocumented custom block internals",
+      "findings": [
+        {
+          "module_id": "decoder-only",
+          "statement": "配置声明为因果语言模型/decoder-only 主干。",
+          "basis": "model_type=sage_ncp",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "rmsnorm",
+          "statement": "配置包含 RMSNorm 参数或对应模型类型。",
+          "basis": "rms_norm_eps=1e-06",
+          "confidence": "direct-config"
+        },
+        {
+          "module_id": "mla",
+          "statement": "配置包含 MLA latent-rank 字段或 model_type 标记。",
+          "basis": "kv_lora_rank=512; q_lora_rank=1536; model_type=sage_ncp",
+          "confidence": "direct-config"
+        }
+      ]
+    },
+    "candidate_modules": [
+      "decoder-only",
+      "rmsnorm",
+      "mla"
+    ]
+  },
+  {
     "id": "hf-nvidia-nvidia-nemotron-labs-dory2-0-4b-bf16",
     "hub_id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
     "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
@@ -10,9 +1506,9 @@
     "hub_created": "2026-12-20",
     "hub_updated": "2026-12-22",
     "downloads_snapshot": 645,
-    "likes_snapshot": 131,
+    "likes_snapshot": 137,
     "rankings": {
-      "trendingScore": 16
+      "trendingScore": 15
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · dory2",
@@ -100,7 +1596,7 @@
     "downloads_snapshot": 397,
     "likes_snapshot": 6,
     "rankings": {
-      "trendingScore": 206
+      "trendingScore": 210
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · deepseek_v4",
@@ -214,11 +1710,11 @@
     "hub_created": "2026-12-18",
     "hub_updated": "2026-12-23",
     "downloads_snapshot": 14012,
-    "likes_snapshot": 938,
+    "likes_snapshot": 957,
     "rankings": {
       "trendingScore": 1,
-      "likes": 148,
-      "lastModified": 537
+      "likes": 145,
+      "lastModified": 836
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · nemotron_h",
@@ -311,10 +1807,10 @@
     "hub_created": "2026-12-18",
     "hub_updated": "2026-12-22",
     "downloads_snapshot": 2282,
-    "likes_snapshot": 238,
+    "likes_snapshot": 240,
     "rankings": {
       "trendingScore": 11,
-      "likes": 724
+      "likes": 719
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · deepseek_v4",
@@ -430,7 +1926,7 @@
     "downloads_snapshot": 6435,
     "likes_snapshot": 32,
     "rankings": {
-      "trendingScore": 38
+      "trendingScore": 40
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3",
@@ -563,7 +2059,7 @@
     "downloads_snapshot": 20,
     "likes_snapshot": 24,
     "rankings": {
-      "trendingScore": 46
+      "trendingScore": 49
     },
     "added_in_snapshot": true,
     "architecture_type": "待拆解",
@@ -610,7 +2106,7 @@
     "downloads_snapshot": 1075,
     "likes_snapshot": 3,
     "rankings": {
-      "trendingScore": 437
+      "trendingScore": 442
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · granite_switch",
@@ -698,7 +2194,7 @@
     "downloads_snapshot": 595,
     "likes_snapshot": 14,
     "rankings": {
-      "trendingScore": 81
+      "trendingScore": 82
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3",
@@ -960,7 +2456,7 @@
     "downloads_snapshot": 22780,
     "likes_snapshot": 60,
     "rankings": {
-      "trendingScore": 310
+      "trendingScore": 417
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3_5_moe_text",
@@ -1146,10 +2642,10 @@
     "hub_created": "2026-12-01",
     "hub_updated": "2026-12-23",
     "downloads_snapshot": 328,
-    "likes_snapshot": 579,
+    "likes_snapshot": 645,
     "rankings": {
       "trendingScore": 2,
-      "likes": 284
+      "likes": 253
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · glm_loop_text",
@@ -1242,9 +2738,9 @@
     "hub_created": "2026-12-01",
     "hub_updated": "2026-12-23",
     "downloads_snapshot": 126,
-    "likes_snapshot": 49,
+    "likes_snapshot": 50,
     "rankings": {
-      "trendingScore": 25
+      "trendingScore": 24
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · glm_loop_text",
@@ -1339,7 +2835,7 @@
     "downloads_snapshot": 10887,
     "likes_snapshot": 101,
     "rankings": {
-      "trendingScore": 308
+      "trendingScore": 311
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3_5_text",
@@ -1651,7 +3147,7 @@
     "downloads_snapshot": 30491,
     "likes_snapshot": 438,
     "rankings": {
-      "trendingScore": 412,
+      "trendingScore": 413,
       "likes": 377
     },
     "added_in_snapshot": true,
@@ -1938,10 +3434,10 @@
     "hub_created": "2026-11-19",
     "hub_updated": "2026-12-11",
     "downloads_snapshot": 5894,
-    "likes_snapshot": 234,
+    "likes_snapshot": 235,
     "rankings": {
-      "trendingScore": 236,
-      "likes": 735
+      "trendingScore": 198,
+      "likes": 734
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · bailing_hybrid",
@@ -2050,7 +3546,7 @@
     "downloads_snapshot": 712,
     "likes_snapshot": 107,
     "rankings": {
-      "trendingScore": 43
+      "trendingScore": 45
     },
     "added_in_snapshot": true,
     "architecture_type": "待拆解",
@@ -2106,7 +3602,7 @@
     "downloads_snapshot": 133101,
     "likes_snapshot": 1416,
     "rankings": {
-      "trendingScore": 57,
+      "trendingScore": 58,
       "downloads": 414,
       "likes": 80
     },
@@ -2210,7 +3706,7 @@
     "downloads_snapshot": 78910,
     "likes_snapshot": 134,
     "rankings": {
-      "trendingScore": 130,
+      "trendingScore": 148,
       "downloads": 594
     },
     "added_in_snapshot": true,
@@ -2258,7 +3754,7 @@
     "downloads_snapshot": 23036,
     "likes_snapshot": 177,
     "rankings": {
-      "trendingScore": 407
+      "trendingScore": 409
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · aion_instruct",
@@ -3008,7 +4504,7 @@
     "downloads_snapshot": 28393,
     "likes_snapshot": 18,
     "rankings": {
-      "trendingScore": 688
+      "trendingScore": 693
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · olmicro",
@@ -3419,7 +4915,7 @@
     "downloads_snapshot": 2750,
     "likes_snapshot": 6,
     "rankings": {
-      "trendingScore": 406
+      "trendingScore": 690
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · nemotron_labs_sigma",
@@ -4053,7 +5549,7 @@
     "downloads_snapshot": 972,
     "likes_snapshot": 42,
     "rankings": {
-      "trendingScore": 146
+      "trendingScore": 147
     },
     "added_in_snapshot": true,
     "architecture_type": "待拆解",
@@ -4100,7 +5596,7 @@
     "downloads_snapshot": 453,
     "likes_snapshot": 20,
     "rankings": {
-      "trendingScore": 165
+      "trendingScore": 164
     },
     "added_in_snapshot": true,
     "architecture_type": "待拆解",
@@ -4335,8 +5831,8 @@
     "downloads_snapshot": 7305,
     "likes_snapshot": 642,
     "rankings": {
-      "trendingScore": 682,
-      "likes": 255
+      "trendingScore": 688,
+      "likes": 256
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3_5_text",
@@ -4903,10 +6399,10 @@
     "hub_created": "2026-10-26",
     "hub_updated": "2026-12-18",
     "downloads_snapshot": 12132,
-    "likes_snapshot": 185,
+    "likes_snapshot": 187,
     "rankings": {
-      "trendingScore": 676,
-      "likes": 983
+      "trendingScore": 306,
+      "likes": 970
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · lfm3",
@@ -5187,7 +6683,7 @@
     "downloads_snapshot": 147877,
     "likes_snapshot": 1523,
     "rankings": {
-      "trendingScore": 28,
+      "trendingScore": 29,
       "downloads": 383,
       "likes": 74
     },
@@ -5277,7 +6773,7 @@
     "downloads_snapshot": 5666,
     "likes_snapshot": 319,
     "rankings": {
-      "trendingScore": 671,
+      "trendingScore": 678,
       "likes": 530
     },
     "added_in_snapshot": true,
@@ -5866,7 +7362,7 @@
     "downloads_snapshot": 12031,
     "likes_snapshot": 300,
     "rankings": {
-      "trendingScore": 397,
+      "trendingScore": 400,
       "likes": 566
     },
     "added_in_snapshot": true,
@@ -5955,7 +7451,7 @@
     "downloads_snapshot": 3220,
     "likes_snapshot": 320,
     "rankings": {
-      "trendingScore": 666,
+      "trendingScore": 672,
       "likes": 528
     },
     "added_in_snapshot": true,
@@ -6151,7 +7647,7 @@
     "downloads_snapshot": 4334,
     "likes_snapshot": 61,
     "rankings": {
-      "trendingScore": 664
+      "trendingScore": 670
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · granite_switch",
@@ -6238,9 +7734,7 @@
     "hub_updated": "2026-12-18",
     "downloads_snapshot": 2781,
     "likes_snapshot": 50,
-    "rankings": {
-      "trendingScore": 663
-    },
+    "rankings": {},
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · granite_switch",
     "architecture_status": "pending",
@@ -6608,7 +8102,7 @@
     "downloads_snapshot": 17099,
     "likes_snapshot": 613,
     "rankings": {
-      "likes": 268
+      "likes": 269
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · lfm2_moe",
@@ -7158,7 +8652,7 @@
     "downloads_snapshot": 220862,
     "likes_snapshot": 814,
     "rankings": {
-      "trendingScore": 73,
+      "trendingScore": 81,
       "downloads": 298,
       "likes": 182
     },
@@ -8377,7 +9871,7 @@
     "downloads_snapshot": 40174,
     "likes_snapshot": 58,
     "rankings": {
-      "trendingScore": 659
+      "trendingScore": 666
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · mimo_v2",
@@ -8472,7 +9966,7 @@
     "downloads_snapshot": 34725,
     "likes_snapshot": 979,
     "rankings": {
-      "trendingScore": 63,
+      "trendingScore": 71,
       "likes": 140
     },
     "added_in_snapshot": true,
@@ -8568,7 +10062,7 @@
     "downloads_snapshot": 50598,
     "likes_snapshot": 21,
     "rankings": {
-      "trendingScore": 656,
+      "trendingScore": 663,
       "downloads": 848
     },
     "added_in_snapshot": true,
@@ -8670,7 +10164,7 @@
     "downloads_snapshot": 1717,
     "likes_snapshot": 28,
     "rankings": {
-      "trendingScore": 655
+      "trendingScore": 662
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3_moe",
@@ -10393,7 +11887,7 @@
     "downloads_snapshot": 7055,
     "likes_snapshot": 553,
     "rankings": {
-      "trendingScore": 648,
+      "trendingScore": 655,
       "likes": 298
     },
     "added_in_snapshot": true,
@@ -13143,7 +14637,7 @@
     "downloads_snapshot": 41183,
     "likes_snapshot": 147,
     "rankings": {
-      "trendingScore": 637
+      "trendingScore": 644
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · granite",
@@ -16434,7 +17928,7 @@
     "downloads_snapshot": 7454,
     "likes_snapshot": 751,
     "rankings": {
-      "trendingScore": 387,
+      "trendingScore": 391,
       "likes": 199
     },
     "added_in_snapshot": true,
@@ -16554,7 +18048,7 @@
     "downloads_snapshot": 11496,
     "likes_snapshot": 277,
     "rankings": {
-      "trendingScore": 624,
+      "trendingScore": 630,
       "likes": 620
     },
     "added_in_snapshot": true,
@@ -16657,7 +18151,7 @@
     "downloads_snapshot": 693201,
     "likes_snapshot": 5107,
     "rankings": {
-      "trendingScore": 623,
+      "trendingScore": 629,
       "downloads": 114,
       "likes": 8
     },
@@ -17725,8 +19219,8 @@
     "downloads_snapshot": 8562,
     "likes_snapshot": 598,
     "rankings": {
-      "trendingScore": 620,
-      "likes": 274
+      "trendingScore": 626,
+      "likes": 275
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · cohere2_moe",
@@ -17944,7 +19438,7 @@
     "downloads_snapshot": 271816,
     "likes_snapshot": 441,
     "rankings": {
-      "trendingScore": 157,
+      "trendingScore": 160,
       "downloads": 263,
       "likes": 374
     },
@@ -19058,7 +20552,7 @@
     "downloads_snapshot": 258059,
     "likes_snapshot": 982,
     "rankings": {
-      "trendingScore": 385,
+      "trendingScore": 389,
       "downloads": 273,
       "likes": 138
     },
@@ -26071,7 +27565,7 @@
     "downloads_snapshot": 86060,
     "likes_snapshot": 1850,
     "rankings": {
-      "trendingScore": 614,
+      "trendingScore": 620,
       "downloads": 560,
       "likes": 53
     },
@@ -32123,7 +33617,7 @@
     "downloads_snapshot": 593,
     "likes_snapshot": 16,
     "rankings": {
-      "trendingScore": 611
+      "trendingScore": 617
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3",
@@ -32567,8 +34061,9 @@
     "hub_created": "2026-03-10",
     "hub_updated": "2026-08-25",
     "downloads_snapshot": 701032,
-    "likes_snapshot": 432,
+    "likes_snapshot": 433,
     "rankings": {
+      "trendingScore": 616,
       "downloads": 112,
       "likes": 382
     },
@@ -36478,7 +37973,7 @@
     "downloads_snapshot": 111120,
     "likes_snapshot": 2017,
     "rankings": {
-      "trendingScore": 608,
+      "trendingScore": 613,
       "downloads": 470,
       "likes": 45
     },
@@ -39872,7 +41367,7 @@
     "downloads_snapshot": 588537,
     "likes_snapshot": 1865,
     "rankings": {
-      "trendingScore": 604,
+      "trendingScore": 609,
       "downloads": 127,
       "likes": 51
     },
@@ -45477,7 +46972,7 @@
     "downloads_snapshot": 18693,
     "likes_snapshot": 482,
     "rankings": {
-      "likes": 340
+      "likes": 341
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · solar_open",
@@ -46746,7 +48241,7 @@
     "downloads_snapshot": 325335,
     "likes_snapshot": 836,
     "rankings": {
-      "trendingScore": 376,
+      "trendingScore": 380,
       "downloads": 236,
       "likes": 172
     },
@@ -47050,7 +48545,7 @@
     "downloads_snapshot": 14072859,
     "likes_snapshot": 1544,
     "rankings": {
-      "trendingScore": 599,
+      "trendingScore": 602,
       "downloads": 2,
       "likes": 70
     },
@@ -48335,7 +49830,7 @@
     "downloads_snapshot": 4514,
     "likes_snapshot": 601,
     "rankings": {
-      "likes": 272
+      "likes": 273
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3",
@@ -54395,7 +55890,7 @@
     "downloads_snapshot": 28023,
     "likes_snapshot": 621,
     "rankings": {
-      "likes": 265
+      "likes": 266
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · kimi_linear",
@@ -58182,7 +59677,7 @@
     "downloads_snapshot": 12808,
     "likes_snapshot": 1169,
     "rankings": {
-      "trendingScore": 128,
+      "trendingScore": 129,
       "likes": 105
     },
     "added_in_snapshot": true,
@@ -62957,7 +64452,7 @@
     "downloads_snapshot": 24963,
     "likes_snapshot": 155,
     "rankings": {
-      "trendingScore": 597
+      "trendingScore": 600
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3",
@@ -63698,10 +65193,10 @@
     "hub_created": "2025-09-18",
     "hub_updated": "2026-01-14",
     "downloads_snapshot": 49711,
-    "likes_snapshot": 286,
+    "likes_snapshot": 287,
     "rankings": {
       "downloads": 866,
-      "likes": 594
+      "likes": 592
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · gpt_oss",
@@ -64214,7 +65709,7 @@
     "downloads_snapshot": 50584,
     "likes_snapshot": 222,
     "rankings": {
-      "trendingScore": 596,
+      "trendingScore": 599,
       "downloads": 850,
       "likes": 783
     },
@@ -64841,7 +66336,7 @@
     "downloads_snapshot": 96747,
     "likes_snapshot": 99,
     "rankings": {
-      "trendingScore": 595,
+      "trendingScore": 598,
       "downloads": 518
     },
     "added_in_snapshot": true,
@@ -65561,7 +67056,7 @@
     "downloads_snapshot": 2652,
     "likes_snapshot": 185,
     "rankings": {
-      "likes": 981
+      "likes": 983
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · bailing_moe",
@@ -73434,7 +74929,7 @@
     "likes_snapshot": 505,
     "rankings": {
       "downloads": 612,
-      "likes": 327
+      "likes": 328
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · seed_oss",
@@ -81252,7 +82747,7 @@
     "downloads_snapshot": 1566,
     "likes_snapshot": 38,
     "rankings": {
-      "trendingScore": 593
+      "trendingScore": 596
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · bailing_moe",
@@ -81438,7 +82933,7 @@
     "likes_snapshot": 626,
     "rankings": {
       "downloads": 351,
-      "likes": 261
+      "likes": 262
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3",
@@ -81526,7 +83021,7 @@
     "downloads_snapshot": 55937,
     "likes_snapshot": 1193,
     "rankings": {
-      "trendingScore": 375,
+      "trendingScore": 379,
       "downloads": 797,
       "likes": 101
     },
@@ -81575,9 +83070,9 @@
     "hub_created": "2025-08-04",
     "hub_updated": "2025-08-26",
     "downloads_snapshot": 4958783,
-    "likes_snapshot": 5363,
+    "likes_snapshot": 5364,
     "rankings": {
-      "trendingScore": 59,
+      "trendingScore": 62,
       "downloads": 9,
       "likes": 7
     },
@@ -81688,7 +83183,7 @@
     "downloads_snapshot": 1547696,
     "likes_snapshot": 5537,
     "rankings": {
-      "trendingScore": 55,
+      "trendingScore": 57,
       "downloads": 36,
       "likes": 6
     },
@@ -81995,7 +83490,7 @@
     "hub_created": "2025-07-30",
     "hub_updated": "2025-08-14",
     "downloads_snapshot": 45430,
-    "likes_snapshot": 776,
+    "likes_snapshot": 777,
     "rankings": {
       "trendingScore": 285,
       "downloads": 940,
@@ -83234,7 +84729,7 @@
     "downloads_snapshot": 8425,
     "likes_snapshot": 413,
     "rankings": {
-      "likes": 398
+      "likes": 399
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3_moe",
@@ -83329,7 +84824,7 @@
     "downloads_snapshot": 4891,
     "likes_snapshot": 241,
     "rankings": {
-      "trendingScore": 591,
+      "trendingScore": 594,
       "likes": 713
     },
     "added_in_snapshot": true,
@@ -83721,7 +85216,7 @@
     "downloads_snapshot": 44913,
     "likes_snapshot": 1394,
     "rankings": {
-      "trendingScore": 373,
+      "trendingScore": 377,
       "downloads": 950,
       "likes": 84
     },
@@ -84016,7 +85511,7 @@
     "likes_snapshot": 1406,
     "rankings": {
       "downloads": 312,
-      "likes": 81
+      "likes": 82
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · glm4_moe",
@@ -85217,7 +86712,7 @@
     "downloads_snapshot": 13533,
     "likes_snapshot": 284,
     "rankings": {
-      "likes": 600
+      "likes": 601
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · exaone4",
@@ -85951,7 +87446,7 @@
     "downloads_snapshot": 175221,
     "likes_snapshot": 1106,
     "rankings": {
-      "trendingScore": 107,
+      "trendingScore": 109,
       "downloads": 336,
       "likes": 116
     },
@@ -90458,7 +91953,7 @@
     "likes_snapshot": 584,
     "rankings": {
       "downloads": 533,
-      "likes": 279
+      "likes": 280
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · hunyuan_v1_moe",
@@ -91944,9 +93439,9 @@
     "downloads_snapshot": 119555,
     "likes_snapshot": 186,
     "rankings": {
-      "trendingScore": 371,
+      "trendingScore": 375,
       "downloads": 447,
-      "likes": 975
+      "likes": 976
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · smollm3",
@@ -92079,7 +93574,7 @@
     "downloads_snapshot": 4031,
     "likes_snapshot": 20,
     "rankings": {
-      "trendingScore": 372
+      "trendingScore": 376
     },
     "added_in_snapshot": true,
     "architecture_type": "待拆解",
@@ -96377,7 +97872,7 @@
     "downloads_snapshot": 1967,
     "likes_snapshot": 638,
     "rankings": {
-      "likes": 256
+      "likes": 257
     },
     "added_in_snapshot": true,
     "architecture_type": "待拆解",
@@ -96854,7 +98349,7 @@
     "likes_snapshot": 184,
     "rankings": {
       "downloads": 718,
-      "likes": 985
+      "likes": 986
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · minimax_m1",
@@ -99422,7 +100917,7 @@
     "downloads_snapshot": 218168,
     "likes_snapshot": 1106,
     "rankings": {
-      "trendingScore": 589,
+      "trendingScore": 592,
       "downloads": 302,
       "likes": 115
     },
@@ -99770,7 +101265,7 @@
     "downloads_snapshot": 113190,
     "likes_snapshot": 2460,
     "rankings": {
-      "trendingScore": 588,
+      "trendingScore": 591,
       "downloads": 462,
       "likes": 33
     },
@@ -104306,7 +105801,7 @@
     "downloads_snapshot": 65737,
     "likes_snapshot": 252,
     "rankings": {
-      "trendingScore": 586,
+      "trendingScore": 589,
       "downloads": 714,
       "likes": 683
     },
@@ -105077,7 +106572,7 @@
     "downloads_snapshot": 809096,
     "likes_snapshot": 98,
     "rankings": {
-      "trendingScore": 367,
+      "trendingScore": 371,
       "downloads": 92
     },
     "added_in_snapshot": true,
@@ -105166,9 +106661,9 @@
     "downloads_snapshot": 526470,
     "likes_snapshot": 231,
     "rankings": {
-      "trendingScore": 368,
+      "trendingScore": 372,
       "downloads": 144,
-      "likes": 750
+      "likes": 751
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3",
@@ -105604,9 +107099,9 @@
     "downloads_snapshot": 11286470,
     "likes_snapshot": 589,
     "rankings": {
-      "trendingScore": 225,
+      "trendingScore": 228,
       "downloads": 3,
-      "likes": 276
+      "likes": 277
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3",
@@ -105692,9 +107187,9 @@
     "hub_created": "2025-04-27",
     "hub_updated": "2025-07-26",
     "downloads_snapshot": 10088572,
-    "likes_snapshot": 1889,
+    "likes_snapshot": 1890,
     "rankings": {
-      "trendingScore": 106,
+      "trendingScore": 102,
       "downloads": 4,
       "likes": 49
     },
@@ -105797,9 +107292,9 @@
     "hub_created": "2025-04-27",
     "hub_updated": "2025-07-26",
     "downloads_snapshot": 4707359,
-    "likes_snapshot": 1588,
+    "likes_snapshot": 1589,
     "rankings": {
-      "trendingScore": 127,
+      "trendingScore": 108,
       "downloads": 12,
       "likes": 69
     },
@@ -105978,7 +107473,7 @@
     "downloads_snapshot": 3143153,
     "likes_snapshot": 791,
     "rankings": {
-      "trendingScore": 126,
+      "trendingScore": 128,
       "downloads": 19,
       "likes": 188
     },
@@ -106068,9 +107563,9 @@
     "downloads_snapshot": 1757442,
     "likes_snapshot": 643,
     "rankings": {
-      "trendingScore": 224,
+      "trendingScore": 227,
       "downloads": 31,
-      "likes": 253
+      "likes": 254
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen3",
@@ -107710,7 +109205,7 @@
     "downloads_snapshot": 2412,
     "likes_snapshot": 310,
     "rankings": {
-      "likes": 547
+      "likes": 548
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · deepseek_v3",
@@ -108070,7 +109565,7 @@
     "downloads_snapshot": 9377,
     "likes_snapshot": 1531,
     "rankings": {
-      "trendingScore": 222,
+      "trendingScore": 225,
       "likes": 72
     },
     "added_in_snapshot": true,
@@ -109824,7 +111319,7 @@
     "downloads_snapshot": 12362,
     "likes_snapshot": 488,
     "rankings": {
-      "likes": 337
+      "likes": 338
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · glm4",
@@ -110728,7 +112223,7 @@
     "downloads_snapshot": 75544,
     "likes_snapshot": 3150,
     "rankings": {
-      "trendingScore": 366,
+      "trendingScore": 370,
       "downloads": 613,
       "likes": 23
     },
@@ -112924,7 +114419,7 @@
     "hub_created": "2025-03-10",
     "hub_updated": "2025-04-04",
     "downloads_snapshot": 190784,
-    "likes_snapshot": 1452,
+    "likes_snapshot": 1453,
     "rankings": {
       "trendingScore": 142,
       "downloads": 322,
@@ -113167,7 +114662,7 @@
     "downloads_snapshot": 31173,
     "likes_snapshot": 2927,
     "rankings": {
-      "trendingScore": 584,
+      "trendingScore": 587,
       "likes": 28
     },
     "added_in_snapshot": true,
@@ -114756,7 +116251,7 @@
     "downloads_snapshot": 19402,
     "likes_snapshot": 213,
     "rankings": {
-      "likes": 834
+      "likes": 836
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · deepseek_v3",
@@ -115260,7 +116755,7 @@
     "downloads_snapshot": 26376,
     "likes_snapshot": 239,
     "rankings": {
-      "likes": 719
+      "likes": 720
     },
     "added_in_snapshot": true,
     "architecture_type": "待拆解 · gemma3_text",
@@ -115311,7 +116806,7 @@
     "rankings": {
       "trendingScore": 282,
       "downloads": 241,
-      "likes": 152
+      "likes": 153
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · phi3",
@@ -119474,9 +120969,9 @@
     "hub_created": "2025-01-20",
     "hub_updated": "2025-03-27",
     "downloads_snapshot": 2379148,
-    "likes_snapshot": 13741,
+    "likes_snapshot": 13742,
     "rankings": {
-      "trendingScore": 105,
+      "trendingScore": 107,
       "downloads": 24,
       "likes": 1
     },
@@ -119688,7 +121183,7 @@
     "downloads_snapshot": 533715,
     "likes_snapshot": 1643,
     "rankings": {
-      "trendingScore": 365,
+      "trendingScore": 369,
       "downloads": 141,
       "likes": 67
     },
@@ -119794,11 +121289,11 @@
     "hub_created": "2025-01-20",
     "hub_updated": "2025-02-24",
     "downloads_snapshot": 260221,
-    "likes_snapshot": 938,
+    "likes_snapshot": 940,
     "rankings": {
-      "trendingScore": 577,
+      "trendingScore": 280,
       "downloads": 271,
-      "likes": 147
+      "likes": 148
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · qwen2",
@@ -119982,7 +121477,7 @@
     "downloads_snapshot": 47699,
     "likes_snapshot": 728,
     "rankings": {
-      "trendingScore": 221,
+      "trendingScore": 224,
       "downloads": 909,
       "likes": 209
     },
@@ -120167,7 +121662,7 @@
     "downloads_snapshot": 5467,
     "likes_snapshot": 971,
     "rankings": {
-      "trendingScore": 364,
+      "trendingScore": 368,
       "likes": 142
     },
     "added_in_snapshot": true,
@@ -121057,7 +122552,7 @@
     "downloads_snapshot": 29685,
     "likes_snapshot": 238,
     "rankings": {
-      "likes": 723
+      "likes": 724
     },
     "added_in_snapshot": true,
     "architecture_type": "配置证据待人工复核 · internlm3",
