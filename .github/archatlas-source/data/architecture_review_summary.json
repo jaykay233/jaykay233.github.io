@@ -1,18 +1,18 @@
 {
-  "models": 1420,
+  "models": 1421,
   "config_status": {
-    "ok": 1330,
+    "ok": 1331,
     "not-found": 26,
     "http-401": 64
   },
-  "analyzed": 1330,
-  "with_structural_findings": 1323,
+  "analyzed": 1331,
+  "with_structural_findings": 1324,
   "without_config": 90,
   "module_findings": {
-    "decoder-only": 1275,
-    "rope": 1167,
-    "rmsnorm": 1114,
-    "gqa": 817,
+    "decoder-only": 1276,
+    "rope": 1168,
+    "rmsnorm": 1115,
+    "gqa": 818,
     "moe-ffn": 507,
     "hybrid-attention": 323,
     "sliding-window": 174,
@@ -26,7 +26,7 @@
     "kda": 2
   },
   "finding_confidence": {
-    "direct-config": 5374,
+    "direct-config": 5378,
     "family-config-inference": 343
   }
 }
