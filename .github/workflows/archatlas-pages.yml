@@ -48,6 +48,9 @@ jobs:
           # Preserve PDF inference reports when the root snapshot is replaced.
           mkdir -p public/inference-reports
           rsync -a inference-reports/ public/inference-reports/
+          # Preserve handwritten model notes when the root snapshot is replaced.
+          mkdir -p public/model-handwrite
+          rsync -a model-handwrite/ public/model-handwrite/
       - name: Replace the website root with ArchAtlas
         run: |
           rsync -a --delete --exclude='/.git/' --exclude='/.github/' --exclude='/public/' --exclude='/scripts/' --exclude='/tests/' --exclude='/.gitignore' public/ ./

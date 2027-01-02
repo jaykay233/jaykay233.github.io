@@ -1,0 +1,25 @@
+{
+  "updated_at": "2027-01-02",
+  "models": [
+    {
+      "id": "deepseek-v4.1-flash",
+      "title": "DeepSeek V4.1 Flash",
+      "family": "DeepSeek",
+      "status": "待手写",
+      "updated_at": "2027-01-02",
+      "summary": "从配置、embedding、attention、MoE 到输出头，按模块手写一份可读的前向实现。",
+      "path": "models/deepseek-v4.1-flash/",
+      "tags": ["DeepSeek", "MoE", "Flash"]
+    },
+    {
+      "id": "loop-transformer",
+      "title": "Loop Transformer",
+      "family": "Loop Transformer",
+      "status": "待手写",
+      "updated_at": "2027-01-02",
+      "summary": "循环共享层的 Transformer。后续相关变体会逐个补进这一组。",
+      "path": "models/loop-transformer/",
+      "tags": ["Loop", "权重共享", "递归深度"]
+    }
+  ]
+}

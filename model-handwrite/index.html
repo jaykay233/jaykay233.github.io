@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f6f2">
+  <title>模型手写实现 · ArchAtlas</title>
+  <link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="返回 ArchAtlas"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><span><b>archatlas</b><small>MODEL HANDWRITE NOTES</small></span></a>
+      <nav>
+        <a href="/">模型架构图谱</a>
+        <span class="divider">/</span>
+        <a href="/inference-reports/">推理优化记录</a>
+        <span class="divider">/</span>
+        <a href="/interview-questions/">面试题库</a>
+        <span class="divider">/</span>
+        <span>模型手写</span>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="pulse"></span> FROM-SCRATCH MODEL NOTES <span class="updated" id="updated">持续更新</span></div>
+        <h1>模型 <em>手写实现</em></h1>
+        <p>按模型逐个手写结构、前向和关键模块。先从 DeepSeek V4.1 Flash 和 Loop Transformer 相关模型开始，代码和笔记都放在各自目录里。</p>
+        <div class="hero-meta"><span>逐模型手写</span><span>按系列归档</span><span id="model-total">0 个模型</span></div>
+      </section>
+      <section class="category-grid" id="families" aria-label="按系列筛选"></section>
+      <section class="toolbar">
+        <div><span class="section-kicker">MODEL INDEX</span><h2 id="list-title">全部模型 <small id="result-count">0</small></h2></div>
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索模型或关键词…" autocomplete="off"></label>
+      </section>
+      <section class="model-list" id="models" aria-live="polite"></section>
+      <footer><span>ARCHATLAS · MODEL HANDWRITE</span><span>目录写在 models.json，手写代码放在 models/ 下对应文件夹。</span></footer>
+    </main>
+  </div>
+  <script src="./app.js?v=1" defer></script>
+</body>
+</html>
